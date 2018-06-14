@@ -17,7 +17,7 @@ The commands are fairly self explanatory. `/uhcstart` works as a command to star
 
 `/uhcreset` or its alias `/uhcstop` will halt the game if it is running, and reset the game to its lobby state. Nothing more.
 
-`/uhcprep` needs to be run before starting the UHC. The plugin will automatically prep the world when loaded, but if scoreboard objectives are deleted or the worldborder is changed. Since `/uhcreset` actually does re-prepare the world, it is acceptable to reset the game before starting it in lieu of running `/uhcprep`
+`/uhcprep` needs to be run before starting the UHC. The plugin will automatically prep the world when loaded, but if scoreboard objectives are deleted or the worldborder is changed, `/uhcprep` will need to be run again. Since `/uhcreset` actually does re-prepare the world, it is acceptable to reset the game before starting it in lieu of running `/uhcprep`
 
 ### Game Options: `/uhcoptions`
 The format of this command is `/uhcoptions [option] [value]`. Alterable options are:
@@ -35,3 +35,14 @@ The format of this command is `/uhcoptions [option] [value]`. Alterable options 
 Players are automatically registered upon joining the UHC world. However, they will not be considered an active participant unless they are in survival mode. If a player switches into survival mode after joining the world, they will need to be manually registered with `/uhcreg [playername]`.
 
 A player who loses connection will not be considered in the game until they rejoin, however, no checks for whether a win condition has been met will be made when they log out (i.e. if there are two players remaining in solo mode and one disconnects, the other player will not automatically be crowned the winner). If an admin is sure the player is not returning, they can run `/uhcunreg [playername]` to inform the plugin that the person has dropped out, and that even if they do rejoin, they will not be considered a live player again until they are manually re-registered with `/uhcreg`.
+
+### Info Commands: `/uhctime` and `/uhcstatus`
+`/uhctime` is a command that can be run by everybody. While the game is active, it will display how much time has elapsed to the user.
+
+`/uhcstatus` will dump information about the game to the server logs.
+
+## Important Notes:
+* `/uhcprep` or `/uhcreset` needs to be run before starting the game.
+* `/uhcreg` needs to be run on players who switch to survival after joining the world.
+* A player who has been unregistered by `/uhcunreg` can only be re-registered with `/uhreg`
+* Ensure team mode is off if playing solos, else ensure it is on for proper functionality.
