@@ -37,12 +37,11 @@ Players are automatically registered upon joining the UHC world. However, they w
 A player who loses connection will not be considered in the game until they rejoin, however, no checks for whether a win condition has been met will be made when they log out (i.e. if there are two players remaining in solo mode and one disconnects, the other player will not automatically be crowned the winner). If an admin is sure the player is not returning, they can run `/uhcunreg [playername]` to inform the plugin that the person has dropped out, and that even if they do rejoin, they will not be considered a live player again until they are manually re-registered with `/uhcreg`.
 
 ### Info Commands: `/uhctime` and `/uhcstatus`
-`/uhctime` is a command that can be run by everybody. While the game is active, it will display how much time has elapsed to the user.
+`/uhctime` is a command that can be run by everybody. While the game is active, it will display how much time has elapsed to the user. Alternatively, any player can also type `/uhctime [option]` to change how the time elapsed is displayed to them. `[option]` can be replaced with: `toggle, chat, scoreboard, subtitle`.
 
-`/uhcstatus` will dump information about the game to the server logs.
+`/uhcstatus` will dump information about the game to the admin who requested it. A-mei-zing.
 
 ## Important Notes:
 * `/uhcprep` or `/uhcreset` needs to be run before starting the game.
-* `/uhcreg` needs to be run on players who switch to survival after joining the world.
 * A player who has been unregistered by `/uhcunreg` can only be re-registered with `/uhreg`
 * Ensure team mode is off if playing solos, else ensure it is on for proper functionality.
