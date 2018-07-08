@@ -2,8 +2,7 @@
 
 First off, what is UHC Automation anyways? UHC Automation is a Spigot plugin that aims to be a lightweight wrapper to automate the execution of UHC-style events. In English, this plugin helps server admins run Minecraft events.
 
-This plugin offers 3 options for displaying time elapsed to the player, a fully configurable shrinking world border, solo/team mode, and an episode marker system. All timers are not dependent on server ticks.
-
+This plugin supports both solo mode and team mode, hooking into the vanilla scoreboard teams to do so. Time elapsed can be displayed to all players via 3 modes that each player chooses for themselves via `/uhctime [option]`: chat (on request) or scoreboard or subtitle (continuous display). All options are configurable in-game, including optional episode markers and an optional shrinking border. In the event of a server crash, the plugin will automatically attempt to resume the game on restart. Players who disconnect can be prevented from rejoining by an admin (`/uhcunreg`).
 ## How To Use
 [These notes](#important-notes) are things that the admin running the event should take note of before using this plugin.
 There are four major categories of commands:  
