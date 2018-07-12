@@ -38,7 +38,7 @@ The format of this command is `/uhcoptions [option] [value]`. Alterable options 
 #### Requires `uhca.admin` permission
 Players are automatically registered upon joining the UHC world. However, they will not be considered an active participant unless they are in survival mode. If a player switches into survival mode after joining the world, they will need to be manually registered with `/uhcreg [playername]`.
 
-A player who loses connection will not be considered in the game until they rejoin, however, no checks for whether a win condition has been met will be made when they log out (i.e. if there are two players remaining in solo mode and one disconnects, the other player will not automatically be crowned the winner). If an admin is sure the player is not returning, they can run `/uhcunreg [playername]` to inform the plugin that the person has dropped out, and that even if they do rejoin, they will not be considered a live player again until they are manually re-registered with `/uhcreg`.
+A player who loses connection will not be considered in the game until they rejoin, however, no checks for whether a win condition has been met will be made when they log out (i.e. if there are two players remaining in solo mode and one disconnects, the other player will not automatically be crowned the winner). If an admin is sure the player is not returning, they can run `/uhcunreg [playername]` to inform the plugin that the person has dropped out, and that even if they do rejoin, they will not be considered a live player again until they are manually re-registered with `/uhcreg`. Upon player unregsitration, a check for a win condition will be made.
 
 ### Info Commands: `/uhctime` and `/uhcstatus`
 #### `/uhcstatus` requires the `uhca.admin` permission
